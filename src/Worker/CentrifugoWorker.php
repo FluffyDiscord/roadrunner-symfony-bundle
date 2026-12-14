@@ -28,7 +28,7 @@ use RoadRunner\Centrifugo\Request;
 use Sentry\State\HubInterface as SentryHubInterface;
 use Spiral\Goridge\Exception\RelayException;
 use Spiral\RoadRunner\Environment\Mode;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\DependencyInjection\ServicesResetterInterface;
 use Symfony\Component\HttpKernel\KernelInterface;

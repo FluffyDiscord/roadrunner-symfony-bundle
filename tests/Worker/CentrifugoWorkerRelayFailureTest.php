@@ -13,7 +13,7 @@ use Spiral\Goridge\Exception\HeaderException;
 use Spiral\Goridge\Frame;
 use Spiral\Goridge\StreamRelay;
 use Spiral\RoadRunner\Worker;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\HttpKernel\KernelInterface;
 
 class WaitCountingCentrifugoWorker extends CentrifugoWorker

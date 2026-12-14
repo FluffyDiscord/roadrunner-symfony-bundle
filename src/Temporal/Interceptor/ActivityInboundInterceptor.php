@@ -3,7 +3,7 @@
 namespace FluffyDiscord\RoadRunnerBundle\Temporal\Interceptor;
 
 use FluffyDiscord\RoadRunnerBundle\Temporal\Interceptor\Event\ActivityInbound\ActivityEvent;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 use Temporal\Interceptor\ActivityInbound\ActivityInput;
 use Temporal\Interceptor\Trait\ActivityInboundInterceptorTrait;
 
